@@ -1,0 +1,1 @@
+Pull and run LLM model -> ollama pull tinyllama
